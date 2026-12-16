@@ -444,5 +444,5 @@ This lab shows the full flow from a C program to execution on a RISC-V CPU:
 ---
 
 ## Author
-**Your Name**
+B.MADHULIKA
 B.Tech ECE
