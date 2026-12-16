@@ -51,6 +51,7 @@ ls -ltr
 ```
 
 
+<img width="1383" height="886" alt="Screenshot 2026-12-13 192601" src="https://github.com/user-attachments/assets/5b036d50-3792-4ad7-b15d-8fb82ae46f8a" />
 
 
 <img width="1390" height="852" alt="Screenshot 2026-12-13 191317" src="https://github.com/user-attachments/assets/2120fae1-b060-443d-8c06-2881838ab3b2" />
