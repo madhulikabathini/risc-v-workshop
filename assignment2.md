@@ -27,10 +27,9 @@ I wrote the design in TL-Verilog and simulated it in Makerchip. The code is in `
 ## 6. Manual calculation
 Y = (10 + 4) × 1 = **14**, which shows up as `e` in hex.
 
+
 ## 7. Code and waveform
-Code: `pipeline.tlv`
-## 7. Code and waveform
-Code (also in `pipeline.tlv`):
+Code ( `pipeline.tlv`):
 
 ```
 \m5_TLV_version 1d: tl-x.org
@@ -71,7 +70,7 @@ Code (also in `pipeline.tlv`):
    endmodule
 ```
 
-![Waveform](waveform.png)
+
 
 <img width="1911" height="1015" alt="Screenshot 2026-12-21 232956" src="https://github.com/user-attachments/assets/286ba121-c92d-470d-b2c2-701a555bcc14" />
    
