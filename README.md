@@ -8,6 +8,7 @@ RISC-V Architecture, ABI, Instruction Set Simulation and Verification – VSD Wo
 
 - [Day 1 - Introduction to RISC-V](#day-1)
 - [Day 2 - ABI and Assembly Language Programming](#day-2)
+- [Assignment 2](#assignment-2)
 - [Tools Used](#tools-used)
 - [Repository Structure](#repository-structure)
 - [Author](#author)
@@ -20,7 +21,7 @@ RISC-V Architecture, ABI, Instruction Set Simulation and Verification – VSD Wo
 
 Introduction to the RISC-V ISA, the flow from C program to assembly to machine code, and compiling and simulating programs using the RISC-V GCC toolchain and Spike.
 
-[View Day 1](./Day_1_Introduction_to_RISC-V)
+[View Day 1](Day_1_Introduction_to_RISC-V)
 
 ---
 
@@ -30,7 +31,13 @@ Introduction to the RISC-V ISA, the flow from C program to assembly to machine c
 
 Understanding the RISC-V Application Binary Interface (ABI), register naming and calling conventions, and writing and running assembly programs.
 
-[View Day 2](./Day_2)
+[View Day 2](Day_2)
+
+---
+
+## Assignment 2
+
+[View Assignment 2](assignment2.md)
 
 ---
 
@@ -46,7 +53,7 @@ Understanding the RISC-V Application Binary Interface (ABI), register naming and
 
 ## Repository Structure
 
-```text
+```
 risc-v-workshop/
 │
 ├── Day_1_Introduction_to_RISC-V/
@@ -55,6 +62,7 @@ risc-v-workshop/
 ├── Day_2/
 │   └── README.md
 │
+├── assignment2.md
 └── README.md
 ```
 
@@ -62,7 +70,6 @@ risc-v-workshop/
 
 ## Author
 
-**Madhulika Bathini**
-B.Tech ECE, Anurag University, Hyderabad
-
+**Madhulika Bathini**  
+B.Tech ECE, Anurag University, Hyderabad  
 GitHub: [madhulikabathini](https://github.com/madhulikabathini)
