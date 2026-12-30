@@ -22,7 +22,7 @@ This repository documents the Day 3 labs: combinational, sequential and pipeline
 15. [Troubleshooting](#15-troubleshooting)
 16. [Repository Structure](#16-repository-structure)
 17. [Conclusion](#17-conclusion)
-18. [References](#18-references)
+
 
 ---
 
