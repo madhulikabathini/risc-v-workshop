@@ -4,6 +4,10 @@
 **Roll No:** 24EG104D01
 **Five-digit ID used:** 10401 (the last five digits of my roll number, leaving out the letter)
 
+**Q: How did you get your five-digit ID from your roll number?**
+
+**A:** My roll number is 24EG104D01. I removed the letters (EG and D), which gave 2410401. I then took the last five digits, **10401**.
+
 ## 1. My ID and operands
 | Value | How I got it | Result |
 |---|---|---|
