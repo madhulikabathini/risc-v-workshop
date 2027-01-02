@@ -53,11 +53,12 @@ $xnor_out = !($in1 ^ $in2);
 
 *Diagram*
 
-<img width="100%" alt="Basic Logic Gates - Diagram" src="https://github.com/user-attachments/assets/836fb407-7f03-4606-8411-2ccccd3cb26b?raw=true" />
+<img width="1260" height="585" alt="image" src="https://github.com/user-attachments/assets/85110996-17a8-4fb6-9263-a0b179502c68" />
+
 
 *Waveform*
 
-<img width="100%" alt="Basic Logic Gates - Waveform" src="https://github.com/user-attachments/assets/cc7ad8aa-72d5-4cbc-a51c-4cb3e7ad261d?raw=true" />
+<img width="1262" height="582" alt="image" src="https://github.com/user-attachments/assets/a3ae4217-81b0-493d-90fa-e27eb1b315da" />
 
 
 ### Lab 2: Multiplexers
@@ -84,11 +85,12 @@ $out[7:0] = $sel ? $in1[7:0] : $in2[7:0];
 
 *Diagram*
 
-<img width="100%" alt="Multiplexers - Diagram" src="https://github.com/user-attachments/assets/091e3d5d-6451-4b63-a0d9-cad103cb8a1b?raw=true" />
+<img width="590" height="268" alt="image" src="https://github.com/user-attachments/assets/0068a84c-58a0-477c-9f0e-f73e63068afb" />
 
 *Waveform*
 
-<img width="100%" alt="Multiplexers - Waveform" src="https://github.com/user-attachments/assets/9657dc78-1632-4de7-b439-e50eb7d29ca5?raw=true" />
+<img width="587" height="273" alt="image" src="https://github.com/user-attachments/assets/44729ba5-8083-4621-bba7-c62f0c1dec8f" />
+
 
 
 ### Lab 3: Vector Addition
@@ -111,7 +113,7 @@ $out[4:0] = $in1[3:0] + $in2[3:0];
 
 *Waveform*
 
-<img width="100%" alt="Vector Addition - Waveform" src="https://github.com/user-attachments/assets/bf4aee03-d909-4e33-860c-ad1ff147444e?raw=true" />
+<img width="680" height="305" alt="image" src="https://github.com/user-attachments/assets/492fc078-9b61-4381-a98b-6cea47902742" />
 
 
 ### Lab 4: Combinational Calculator
@@ -141,11 +143,11 @@ $out[31:0] = ($op[1:0] == 2'b00) ? $sum :
 
 *Diagram*
 
-<img width="100%" alt="Combinational Calculator - Diagram" src="https://github.com/user-attachments/assets/9b8f6f58-107a-44e3-9063-4f0fa3fd8ef2?raw=true" />
+<img width="687" height="317" alt="image" src="https://github.com/user-attachments/assets/2b2e55d0-8ce6-48ba-9620-2714216ecf72" />
 
 *Waveform*
 
-<img width="100%" alt="Combinational Calculator - Waveform" src="https://github.com/user-attachments/assets/731b0c8f-19be-4ca0-9257-4460dedab88f?raw=true" />
+<img width="683" height="307" alt="image" src="https://github.com/user-attachments/assets/79d8bedb-beed-4993-84d4-9e2c73ea1979" />
 
 
 ---
@@ -175,11 +177,11 @@ $cnt[31:0] = $reset ? 0 : (>>1$cnt + 1);
 
 *Diagram*
 
-<img width="100%" alt="Free-Running Counter - Diagram" src="https://github.com/user-attachments/assets/01a8f6f1-5fec-48a1-b226-1dd859d5ab58?raw=true" />
+<img width="1145" height="522" alt="image" src="https://github.com/user-attachments/assets/ff2e96d9-c781-429f-a731-f884c1bbe744" />
 
 *Waveform*
 
-<img width="100%" alt="Free-Running Counter - Waveform" src="https://github.com/user-attachments/assets/b058c90b-c075-480d-b3ac-36551cfeb721?raw=true" />
+<img width="1142" height="522" alt="image" src="https://github.com/user-attachments/assets/2c766db2-7e3d-4d3a-ae58-69e185662e5b" />
 
 
 ### Lab 6: Sequential Calculator
@@ -216,11 +218,11 @@ $out[31:0] = $reset ? 32'b0 :
 
 *Diagram*
 
-<img width="100%" alt="Sequential Calculator - Diagram" src="https://github.com/user-attachments/assets/1ddfafeb-0596-41e0-8a25-1a28f72b1940?raw=true" />
+<img width="1142" height="520" alt="image" src="https://github.com/user-attachments/assets/a91394a6-af5a-4acd-b5cb-41a0a5608f35" />
 
-*Waveform*
+*waveform*
 
-<img width="100%" alt="Sequential Calculator - Waveform" src="https://github.com/user-attachments/assets/74f916c7-1a5a-4f87-ba94-41c9b6f1d455?raw=true" />
+<img width="1148" height="535" alt="image" src="https://github.com/user-attachments/assets/9f368453-3255-4029-8ae3-8c8348e0e04d" />
 
 
 ---
@@ -253,12 +255,10 @@ A long computation is split into stages that work in parallel, which can raise c
 
 *Diagram*
 
-<img width="100%" alt="Errors Across a Pipeline - Diagram" src="https://github.com/user-attachments/assets/27c41f56-debd-48c0-af9b-ae4102227ffb?raw=true" />
+<img width="1140" height="527" alt="image" src="https://github.com/user-attachments/assets/7c88645a-bdfa-4b62-a059-469d723635d4" />
 
-*Waveform*
 
-<img width="100%" alt="Errors Across a Pipeline - Waveform" src="https://github.com/user-attachments/assets/fde19f55-a2f8-4b9c-b087-6c8490d9c2c0?raw=true" />
-
+<img width="1147" height="527" alt="image" src="https://github.com/user-attachments/assets/02c7b4d3-3d56-42b3-94b2-3f4ffa677646" />
 
 ### Lab 8: Counter and Calculator in a Pipeline
 
@@ -293,11 +293,12 @@ A long computation is split into stages that work in parallel, which can raise c
 
 *Diagram*
 
-<img width="100%" alt="Counter and Calculator in a Pipeline - Diagram" src="https://github.com/user-attachments/assets/725464ae-0e78-4794-b09e-fba0ed853e1e?raw=true" />
+<img width="1147" height="536" alt="image" src="https://github.com/user-attachments/assets/114b9c31-56a3-46ff-9dca-29f278b69906" />
+
 
 *Waveform*
 
-<img width="100%" alt="Counter and Calculator in a Pipeline - Waveform" src="https://github.com/user-attachments/assets/aad0d137-4543-4469-9bef-3b056f8064fe?raw=true" />
+<img width="1138" height="520" alt="image" src="https://github.com/user-attachments/assets/bccbc84c-094b-4912-ad25-4045658dfe68" />
 
 
 ### Lab 9: Two-Cycle Calculator
@@ -335,11 +336,12 @@ A long computation is split into stages that work in parallel, which can raise c
 
 *Diagram*
 
-<img width="100%" alt="Two-Cycle Calculator - Diagram" src="https://github.com/user-attachments/assets/0c72c9cf-f46e-4f30-80ca-cecd4f32e3be?raw=true" />
+<img width="1132" height="517" alt="image" src="https://github.com/user-attachments/assets/092fc79f-e50d-4a77-87a8-70b7fa26faa5" />
 
 *Waveform*
 
-<img width="100%" alt="Two-Cycle Calculator - Waveform" src="https://github.com/user-attachments/assets/fd0af380-9be9-41c2-9f0a-61ba24c0731c?raw=true" />
+ <img width="1157" height="522" alt="image" src="https://github.com/user-attachments/assets/d614097a-9c36-48ae-a416-5d7c1bc9d463" />
+
 
 
 ---
@@ -374,11 +376,11 @@ A valid signal marks cycles carrying meaningful data, which simplifies control a
 
 *Diagram*
 
-<img width="100%" alt="Pythagorean Pipeline - Diagram" src="https://github.com/user-attachments/assets/2afac9cc-1d1e-41c5-aa80-6d603b8feacf?raw=true" />
+<img width="1128" height="508" alt="image" src="https://github.com/user-attachments/assets/681cf1a6-5876-4ac0-baa2-e112e33675f6" />
 
 *Waveform*
 
-<img width="100%" alt="Pythagorean Pipeline - Waveform" src="https://github.com/user-attachments/assets/8026ac9d-d10e-4585-90e9-c6c472a3afe4?raw=true" />
+<img width="1142" height="521" alt="image" src="https://github.com/user-attachments/assets/42718835-f9d1-4a1d-a4e8-87b8221367de" />
 
 
 ### Lab 11: Total Distance Accumulator
@@ -416,11 +418,11 @@ A valid signal marks cycles carrying meaningful data, which simplifies control a
 
 *Diagram*
 
-<img width="100%" alt="Total Distance Accumulator - Diagram" src="https://github.com/user-attachments/assets/7597f495-4843-4f25-9572-eee6d4a4da52?raw=true" />
+<img width="1142" height="531" alt="image" src="https://github.com/user-attachments/assets/b87574fd-73c5-407e-af2d-a0e91f2490ba" />
 
-*Waveform*
+*waveform*
 
-<img width="100%" alt="Total Distance Accumulator - Waveform" src="https://github.com/user-attachments/assets/f2d1d764-f2c8-4c84-a437-24f3cdc2463f?raw=true" />
+<img width="1147" height="533" alt="image" src="https://github.com/user-attachments/assets/28b5f193-9146-4690-9d50-a48881b5b620" />
 
 
 ### Lab 12: Two-Cycle Calculator with Validity
@@ -461,11 +463,11 @@ A valid signal marks cycles carrying meaningful data, which simplifies control a
 
 *Diagram*
 
-<img width="100%" alt="Two-Cycle Calculator with Validity - Diagram" src="https://github.com/user-attachments/assets/8c5e4687-388b-4683-82dc-0aad0d95a741?raw=true" />
+<img width="1130" height="517" alt="image" src="https://github.com/user-attachments/assets/da5049f7-189e-4f27-816b-ea2680778254" />
 
 *Waveform*
 
-<img width="100%" alt="Two-Cycle Calculator with Validity - Waveform" src="https://github.com/user-attachments/assets/41377a87-d6d6-42bb-9d4d-ebd093f1f65b?raw=true" />
+<img width="1142" height="528" alt="image" src="https://github.com/user-attachments/assets/1c5517d0-3656-496d-8316-2af1836a9519" />
 
 
 ### Lab 13: Calculator with Memory
@@ -512,11 +514,11 @@ A valid signal marks cycles carrying meaningful data, which simplifies control a
 
 *Diagram*
 
-<img width="100%" alt="Calculator with Memory - Diagram" src="https://github.com/user-attachments/assets/964e85c3-685a-46ac-abd9-a798f20e4ccb?raw=true" />
+<img width="1137" height="521" alt="image" src="https://github.com/user-attachments/assets/c7474dcc-b904-4fb5-814c-480bdbb728c3" />
 
 *Waveform*
 
-<img width="100%" alt="Calculator with Memory - Waveform" src="https://github.com/user-attachments/assets/d0ccbc65-7040-4638-a545-96157c3792a4?raw=true" />
+<img width="1140" height="520" alt="image" src="https://github.com/user-attachments/assets/36f91e89-19ad-4f36-9611-db04079126b5" />
 
 
 ---
@@ -561,11 +563,12 @@ A design is divided into small reusable blocks, reducing repeated code.
 
 *Diagram*
 
-<img width="100%" alt="Hierarchical Pythagorean Calculator - Diagram" src="https://github.com/user-attachments/assets/3c9f9f07-cb56-4043-89a4-0dc03b580467?raw=true" />
+<img width="1140" height="527" alt="image" src="https://github.com/user-attachments/assets/4aecab7a-a966-483a-82e0-11113f9a90df" />
+
 
 *Waveform*
 
-<img width="100%" alt="Hierarchical Pythagorean Calculator - Waveform" src="https://github.com/user-attachments/assets/ed352a73-8706-4ece-9a5f-dcd7a05d8ffb?raw=true" />
+<img width="1147" height="532" alt="image" src="https://github.com/user-attachments/assets/e4dd5d35-681b-4bd1-9e82-4a25ef9635b9" />
 
 ---
 
